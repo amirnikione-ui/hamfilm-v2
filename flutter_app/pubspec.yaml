@@ -1,0 +1,38 @@
+name: hamfilm_app
+description: "هم‌فیلم — تماشای گروهی فیلم و گوش دادن همزمان به موزیک"
+publish_to: 'none'
+version: 2.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.2
+  web_socket_channel: ^3.0.1
+  shared_preferences: ^2.3.3
+  provider: ^6.1.2
+  video_player: ^2.9.2
+  just_audio: ^0.9.42
+  audioplayers: ^6.1.0
+  webview_flutter: ^4.10.0
+  file_picker: ^8.1.4
+  permission_handler: ^11.3.1
+  cryptography: ^2.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/avatars/
+    - assets/stickers/
+    - assets/audio/

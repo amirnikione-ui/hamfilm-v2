@@ -1,0 +1,23 @@
+name = "hamfilm-backend"
+main = "src/index.ts"
+compatibility_date = "2025-05-01"
+compatibility_flags = ["nodejs_compat"]
+account_id = "9456c4ac2197205128628af86af1e12e"
+
+[vars]
+OTP_DEV_MODE = "true"
+APP_NAME = "hamfilm"
+JWT_SECRET = "hamfilm_prod_secret_9a8f7c6e5d4b3a2f1e0d9c8b7a6f5e4d3c2b1a0f"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hamfilm-db"
+database_id = "7db8858b-0344-4aa2-9536-53aca5fa0347"
+
+[[durable_objects.bindings]]
+name = "LOBBY"
+class_name = "LobbyRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["LobbyRoom"]

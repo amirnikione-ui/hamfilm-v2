@@ -1,0 +1,7 @@
+name = "hamfilm-web"
+compatibility_date = "2025-05-01"
+account_id = "9456c4ac2197205128628af86af1e12e"
+
+[assets]
+directory = "./public"
+not_found_handling = "single-page-application"
